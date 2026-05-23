@@ -1,0 +1,14 @@
+ai:
+  model: "mimo-7b-reasoning"
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  max_tokens: 8192
+  temperature: 0.1
+
+audit:
+  chains: [ethereum, bsc, polygon, arbitrum, optimism, solana, ton]
+  max_concurrent: 10
+  deep_analysis_limit: 5
+
+reporting:
+  formats: [json, markdown, sarif]
+  output_dir: "./reports"
